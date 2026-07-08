@@ -1,21 +1,11 @@
-<!--
-HOW TO APPLY (your `callmev1nc/callmev1nc` profile repo):
-1. Go to https://github.com/callmev1nc/callmev1nc
-2. Click README.md → the ✏️ pencil (top-right)
-3. Delete everything, paste the content BELOW this comment, then "Commit changes".
-   (Or git clone → replace README.md → git push.)
-
-NOTE: all social links below are FIXED. Your old profile had broken/doubled URLs
-(e.g. https://linkedin.com/in/https://x.com/CallmeV1nccc). Metrics here match your CV + LinkedIn exactly.
--->
 
 <div align="center">
 
 # Hi, I'm Vinh 👋
 ### Full-Stack Developer · Cyber Security Graduate
-**Sydney, Australia** · 🟢 Open to junior full-stack roles (AU / remote)
+**Sydney, Australia** · 🟢 Available for freelance & contract web/software work — and open to junior full-stack roles (AU / remote / Vietnam)
 
-I design, build & ship production web apps end-to-end — **React · Next.js · TypeScript · Node.js · AI (Gemini/Ollama)** — including a live store processing ~70–80 orders/month.
+I design, build & ship production web apps end-to-end — **React · Next.js · TypeScript · Node.js · AI (Gemini/Ollama)** — including a live store processing ~70–80 orders/month. **Available for freelance & contract web/software work.**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/quoc-vinh-p-a91b5b13a)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:vinhquoc14032004@gmail.com)
@@ -25,12 +15,24 @@ I design, build & ship production web apps end-to-end — **React · Next.js · 
 
 ---
 
+### 🛠️ What I build for clients
+
+I design, build & ship **fast, secure, professional websites and software** for small businesses. Available for freelance & contract work.
+
+- 🛒 **Business & e-commerce websites** — storefronts, booking sites, company pages (incl. a live store doing ~70–80 orders/month).
+- ⚙️ **Custom web apps & dashboards** — internal tools, admin panels, AI-powered features.
+- 🔒 **Security audits & hardening** — OWASP checks, secure auth (JWT/Argon2id), rate limiting. (Cyber Security & Ethical Hacking grad, WSU.)
+- 🤖 **AI integrations & chatbots** — Google Gemini, Ollama, Claude Code.
+- 🩺 **Maintenance, hosting & SEO** — Vercel/Supabase, updates, performance.
+
+---
+
 ### 👨‍💻 About Me
 
 - 🔭 **Currently working on** — my live products: an AI-powered Pokémon card store (V1ncc TCG Card Shop), a private AI assistant (VaultChat), and AI security tooling.
 - 🌱 **Currently learning** — advanced TypeScript, Node.js, and applied LLM/AI engineering.
 - 💬 **Ask me about** — full-stack development, web security, API protection, authentication (JWT, Argon2id), OWASP, and building apps that are fast *and* secure.
-- 🤝 **Open to** — junior full-stack roles and collaboration on secure, scalable web apps.
+- 🤝 **Open to** — freelance & contract web/software work, plus junior full-stack roles and collaboration on secure, scalable web apps.
 - 📫 **Reach me** — vinhquoc14032004@gmail.com
 - ⚡ **Fun fact** — I enjoy breaking my own code just to make it more secure.
 
@@ -39,6 +41,7 @@ I design, build & ship production web apps end-to-end — **React · Next.js · 
 ### 🚀 Featured Projects (live & deployed)
 
 - 🔥 **[V1ncc TCG Card Shop](https://poke-mon-app-beta.vercel.app)** — live e-commerce store: 1,100+ Pokémon cards, ~70–80 orders/month, real-time inventory. *(code → [PokeMon-app](https://github.com/callmev1nc/PokeMon-app))*
+- 💇 **[Hair Salon Phương](https://salon-phuong.vercel.app)** — bilingual (Vietnamese/English) website for a family-owned salon in Ho Chi Minh City: services, gallery, story, FAQ, location, SEO.
 - 🧠 **VaultChat** — private AI assistant (Ollama): streaming chat, smart model routing, Postgres history. *(code → [repo](https://github.com/callmev1nc/vinhpham-local-ollama-llm-assistant-with-openwebui-and-vercel-dashboard))*
 - 🔒 **[AI-AGEN-FOR-SECURITY](https://ai-agen-for-security.vercel.app)** — SaaS that scans websites for vulnerabilities and generates compliance PDF reports.
 - 🥗 **[nutrition-coach](https://nutrition-coach-sand.vercel.app)** — AI nutrition coach: personalised meal plans & tracking (Gemini + Supabase).
